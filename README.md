@@ -1,0 +1,1 @@
+First, YOLOv8 and ViT are used to train image and signal data respectively. Then, the trained weights are used to validate the validation set, during which a positioning expert and a classification expert are established to complete expert decision fusion.
